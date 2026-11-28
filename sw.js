@@ -1,6 +1,6 @@
 // Cache semua file supaya aplikasi tetap jalan tanpa internet.
 // Naikkan nomor versi setiap kali file aplikasi diubah.
-const CACHE = "hitung-rupiah-v7";
+const CACHE = "belanjaln-v11";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "icon-512-maskable.png"];
 
 self.addEventListener("install", e => {

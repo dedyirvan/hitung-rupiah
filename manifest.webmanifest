@@ -1,7 +1,7 @@
 {
-  "name": "Hitung Rupiah",
-  "short_name": "Rupiah",
-  "description": "Konversi harga ke Rupiah dengan diskon dan pajak, kurs diisi manual.",
+  "name": "BelanjaLN by dedyirvan",
+  "short_name": "BelanjaLN",
+  "description": "Hitung harga belanja di luar negeri ke Rupiah: diskon, pajak, tip, keranjang, dan anggaran.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,8 +10,21 @@
   "theme_color": "#d7263d",
   "lang": "id",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
